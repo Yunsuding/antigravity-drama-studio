@@ -1,0 +1,55 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*.json
+application_default_credentials.json
+
+# Runtime workspace media & private series outputs (keep clean example & docs)
+workspace/*
+!workspace/00_project_state.example.json
+!workspace/README.md
+
+# Large binary fonts & local sample images (fetched via scripts/download_fonts.py)
+assets/fonts/*.ttf
+assets/fonts/*.otf
+assets/fonts/*.ttc
+assets/images/*
+
+# Media, checkpoints & model weights
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aac
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.tar.gz
+*.zip
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cloud Drive sync & OS junk
+.tmp.driveupload/
+.tmp.drivedownload/
+.DS_Store
+Thumbs.db
+desktop.ini

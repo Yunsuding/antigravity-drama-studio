@@ -1,0 +1,20 @@
+{
+  "status": "UNINITIALIZED",
+  "account_tier": "auto",
+  "gpu_fallback_order": [
+    "G4",
+    "A100",
+    "L4",
+    "FLOW_FALLBACK"
+  ],
+  "project_title": "",
+  "series_dir": "",
+  "selected_track": "",
+  "primary_language": "zh-CN",
+  "gcp_project_id": "",
+  "flow_project_url": "",
+  "locked_flow_assets": [],
+  "current_stage": "UNINITIALIZED",
+  "episodes_status": {},
+  "parallel_series_registry": {}
+}

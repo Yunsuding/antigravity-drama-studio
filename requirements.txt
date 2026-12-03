@@ -1,0 +1,9 @@
+# Core dependencies for local TTS synthesis, 16-grid QA, staging maps & subtitle mastering
+google-genai>=1.0.0
+Pillow>=10.0.0
+
+# Optional local ArcFace identity audit (runs automatically on Colab GPU or install locally if needed)
+# insightface>=0.7.3
+# onnxruntime>=1.18.0
+# opencv-python>=4.9.0
+# numpy>=1.26.0
